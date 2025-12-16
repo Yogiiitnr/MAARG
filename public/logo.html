@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Maarg Logo</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background: #0f0f0f;
+      margin: 0;
+      font-family: 'Segoe UI', system-ui, sans-serif;
+    }
+    .logo-container {
+      text-align: center;
+    }
+    .logo-variants {
+      display: flex;
+      gap: 60px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .logo-box {
+      padding: 40px;
+      border-radius: 20px;
+      margin: 20px;
+    }
+    .dark-bg { background: #0f0f0f; }
+    .light-bg { background: #ffffff; }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo-icon {
+      width: 60px;
+      height: 60px;
+      background: linear-gradient(135deg, #f97316, #ec4899);
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 30px rgba(249, 115, 22, 0.3);
+    }
+    .logo-icon svg {
+      width: 36px;
+      height: 36px;
+      fill: white;
+    }
+    .logo-text {
+      font-size: 48px;
+      font-weight: 800;
+      background: linear-gradient(135deg, #f97316, #ec4899);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .logo-text-dark {
+      color: #1f2937;
+    }
+    .tagline {
+      margin-top: 8px;
+      font-size: 14px;
+      color: #9ca3af;
+      letter-spacing: 2px;
+    }
+    .tagline-dark {
+      color: #6b7280;
+    }
+    h2 {
+      color: #9ca3af;
+      margin-bottom: 30px;
+      font-weight: 400;
+    }
+    .instructions {
+      margin-top: 40px;
+      padding: 20px;
+      background: #1f1f1f;
+      border-radius: 12px;
+      color: #9ca3af;
+      max-width: 500px;
+    }
+    .instructions h3 {
+      color: #f97316;
+      margin-top: 0;
+    }
+    
+    /* Large logo for export */
+    .logo-large {
+      transform: scale(1.5);
+      margin: 60px;
+    }
+  </style>
+</head>
+<body>
+  <div class="logo-container">
+    <h2>Right-click on any logo below → "Save image as" or take a screenshot</h2>
+    
+    <div class="logo-variants">
+      <!-- Dark Background Version -->
+      <div class="logo-box dark-bg">
+        <div class="logo logo-large">
+          <div class="logo-icon">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" fill="white"/>
+            </svg>
+          </div>
+          <div>
+            <div class="logo-text">Maarg</div>
+            <div class="tagline">EMPOWERING SMALL BUSINESSES</div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Light Background Version -->
+      <div class="logo-box light-bg">
+        <div class="logo logo-large">
+          <div class="logo-icon">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" fill="white"/>
+            </svg>
+          </div>
+          <div>
+            <div class="logo-text">Maarg</div>
+            <div class="tagline tagline-dark">EMPOWERING SMALL BUSINESSES</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Icon Only Versions -->
+    <h2 style="margin-top: 60px;">Icon Only Versions</h2>
+    <div class="logo-variants">
+      <div class="logo-box dark-bg">
+        <div class="logo-icon" style="width: 120px; height: 120px; border-radius: 24px;">
+          <svg viewBox="0 0 24 24" style="width: 72px; height: 72px;" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" fill="white"/>
+          </svg>
+        </div>
+      </div>
+      <div class="logo-box light-bg">
+        <div class="logo-icon" style="width: 120px; height: 120px; border-radius: 24px;">
+          <svg viewBox="0 0 24 24" style="width: 72px; height: 72px;" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" fill="white"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+    
+    <div class="instructions">
+      <h3>📸 How to save as PNG:</h3>
+      <ol>
+        <li>Use <strong>Windows + Shift + S</strong> to open Snipping Tool</li>
+        <li>Select the logo you want</li>
+        <li>Paste in Paint or PowerPoint</li>
+        <li>Save as PNG</li>
+      </ol>
+      <p>Or use browser extension like "GoFullPage" to capture.</p>
+    </div>
+  </div>
+</body>
+</html>
